@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Maison Dorée — A Michelin three-star fine dining experience rooted in French tradition, perfected in New York." />
+  <title>Maison Dorée — Fine Dining</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════ -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">Maison <span>Dorée</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#reservation">Contact</a></li>
+    </ul>
+
+    <a href="#reservation" class="nav-reserve">Reserve a Table</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+    <a href="#about"       class="mob-link">About</a>
+    <a href="#menu"        class="mob-link">Menu</a>
+    <a href="#hours"       class="mob-link">Hours</a>
+    <a href="#reviews"     class="mob-link">Reviews</a>
+    <a href="#reservation" class="mob-link">Reserve</a>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ════════════════════════════════════════ -->
+  <section id="home">
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <div class="hero-ornament" aria-hidden="true"></div>
+    <p class="hero-tag">Est. 2009 · Paris &amp; New York</p>
+
+    <h1 class="hero-title">
+      Maison<em>Dorée</em>
+    </h1>
+
+    <p class="hero-sub">
+      Where French culinary tradition meets the art of modern refinement.
+      An unforgettable journey for the senses.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="#menu"        class="btn-primary">Explore Menu</a>
+      <a href="#reservation" class="btn-outline">Reserve a Table</a>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       ABOUT
+  ════════════════════════════════════════ -->
+  <section id="about">
+    <div class="about-grid">
+
+      <div class="about-img-wrap reveal">
+        <img
+          src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=800&q=80"
+          alt="Chef at Maison Dorée"
+          class="about-img"
+          loading="lazy"
+        />
+        <div class="about-badge" aria-label="15 Years of Excellence">
+          <strong>15</strong>
+          <span>Years of Excellence</span>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Crafted with<br /><em>Passion &amp; Purpose</em></h2>
+        <div class="divider"></div>
+        <p>
+          Maison Dorée was born from a singular vision — to bring the timeless elegance of Parisian
+          dining to the heart of New York. Chef Édouard Fontaine, trained under three Michelin-starred
+          masters, returned to reimagine what fine dining could be.
+        </p>
+        <p>
+          Every plate is a composition. Every ingredient is sourced with intention — from small farms
+          in Provence, from coastal fishermen in Brittany, from the finest seasonal purveyors the
+          world has to offer. We believe that great food is not just nourishment; it is memory made edible.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><strong>3</strong><span>Michelin Stars</span></div>
+          <div class="stat"><strong>48</strong><span>Seats</span></div>
+          <div class="stat"><strong>200+</strong><span>Wine Labels</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       MENU
+  ════════════════════════════════════════ -->
+  <section id="menu">
+    <div class="centered reveal">
+      <span class="section-label">Culinary Experience</span>
+      <h2 class="section-title">The <em>Menu</em></h2>
+      <div class="divider"></div>
+    </div>
+
+    <!-- Tab Buttons -->
+    <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+      <button class="tab-btn active" data-tab="starters" role="tab" aria-selected="true"  aria-controls="tab-starters">Starters</button>
+      <button class="tab-btn"        data-tab="mains"    role="tab" aria-selected="false" aria-controls="tab-mains">Mains</button>
+      <button class="tab-btn"        data-tab="desserts" role="tab" aria-selected="false" aria-controls="tab-desserts">Desserts</button>
+      <button class="tab-btn"        data-tab="drinks"   role="tab" aria-selected="false" aria-controls="tab-drinks">Drinks</button>
+    </div>
+
+    <!-- STARTERS -->
+    <div class="menu-panel active" id="tab-starters" role="tabpanel">
+      <div class="menu-items">
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Caviar Impérial</div>
+            <div class="menu-item-desc">Ossetra caviar, crème fraîche, warm blinis, chive oil</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$98</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Foie Gras Torchon</div>
+            <div class="menu-item-desc">Duck liver, Sauternes gelée, toasted brioche, fig compote</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$62</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Scallops Saint-Jacques</div>
+            <div class="menu-item-desc">Pan-seared Brittany scallops, cauliflower velouté, truffle shavings</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$54</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Soupe à l'Oignon</div>
+            <div class="menu-item-desc">Classic French onion, Comté gratinée, house-baked baguette</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$28</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Burrata &amp; Heirloom Tomato</div>
+            <div class="menu-item-desc">Stracciatella, aged balsamic, Maldon salt, fresh basil oil</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$34</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAINS -->
+    <div class="menu-panel" id="tab-mains" role="tabpanel">
+      <div class="menu-items">
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Wagyu Entrecôte</div>
+            <div class="menu-item-desc">A5 Japanese Wagyu, pommes dauphine, Bordelaise, bone marrow butter</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$185</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Sole Meunière</div>
+            <div class="menu-item-desc">Dover sole, brown butter, capers, lemon, pommes vapeur</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$88</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Canard à l'Orange</div>
+            <div class="menu-item-desc">Duck breast, orange jus, braised endive, wild rice, duck confit croquette</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$74</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Risotto Périgord</div>
+            <div class="menu-item-desc">Black truffle, aged Parmesan, Carnaroli rice, white truffle oil</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$68</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Rack of Lamb Provençale</div>
+            <div class="menu-item-desc">Herb-crusted, ratatouille niçoise, rosemary jus, tapenade</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$96</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DESSERTS -->
+    <div class="menu-panel" id="tab-desserts" role="tabpanel">
+      <div class="menu-items">
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Soufflé au Grand Marnier</div>
+            <div class="menu-item-desc">Classic orange liqueur soufflé, Chantilly cream (allow 20 mins)</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$28</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Tarte Tatin</div>
+            <div class="menu-item-desc">Caramelised apple, puff pastry, Calvados crème anglaise</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$22</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Crème Brûlée Classique</div>
+            <div class="menu-item-desc">Madagascar vanilla bean custard, caramelised demerara crust</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$18</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Chocolate Fondant</div>
+            <div class="menu-item-desc">Valrhona 70% dark, liquid centre, salted caramel ice cream</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$24</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DRINKS -->
+    <div class="menu-panel" id="tab-drinks" role="tabpanel">
+      <div class="menu-items">
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Kir Royale</div>
+            <div class="menu-item-desc">Champagne, crème de cassis, blackcurrant</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$24</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">French 75</div>
+            <div class="menu-item-desc">Gin, lemon, sugar, Champagne</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$22</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Château Margaux 2015</div>
+            <div class="menu-item-desc">Bordeaux, Cabernet Sauvignon dominant, premier cru</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$480</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Sommelier's Selection</div>
+            <div class="menu-item-desc">4-glass wine pairing curated to your tasting menu</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$145</div>
+        </div>
+        <div class="menu-item reveal">
+          <div class="menu-item-info">
+            <div class="menu-item-name">Poire William Digestif</div>
+            <div class="menu-item-desc">Williams pear brandy, aged 12 years, Alsatian distillery</div>
+          </div>
+          <div class="menu-dots" aria-hidden="true"></div>
+          <div class="menu-item-price">$32</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       WORKING HOURS
+  ════════════════════════════════════════ -->
+  <section id="hours">
+    <div class="centered reveal">
+      <span class="section-label">When to Visit</span>
+      <h2 class="section-title">Working <em>Hours</em></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="hours-grid">
+      <div class="hours-card reveal">
+        <h3>Lunch Service</h3>
+        <div class="hours-row"><span class="day">Monday</span>         <span class="closed">Closed</span></div>
+        <div class="hours-row"><span class="day">Tuesday – Friday</span><span class="time">12:00 – 14:30</span></div>
+        <div class="hours-row"><span class="day">Saturday</span>        <span class="time">12:00 – 15:00</span></div>
+        <div class="hours-row"><span class="day">Sunday</span>          <span class="time">11:30 – 15:00</span></div>
+      </div>
+      <div class="hours-card reveal">
+        <h3>Dinner Service</h3>
+        <div class="hours-row"><span class="day">Monday</span>              <span class="closed">Closed</span></div>
+        <div class="hours-row"><span class="day">Tuesday – Thursday</span>  <span class="time">18:30 – 22:00</span></div>
+        <div class="hours-row"><span class="day">Friday – Saturday</span>   <span class="time">18:00 – 23:00</span></div>
+        <div class="hours-row"><span class="day">Sunday</span>              <span class="time">18:30 – 21:30</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       REVIEWS
+  ════════════════════════════════════════ -->
+  <section id="reviews">
+    <div class="centered reveal">
+      <span class="section-label">Guest Experiences</span>
+      <h2 class="section-title">What People <em>Say</em></h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="reviews-grid">
+
+      <article class="review-card reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p class="review-text">"An extraordinary evening. Every course was a revelation — the Wagyu melted like silk, and the soufflé arrived at the perfect moment. This is what dining should always feel like."</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">M</div>
+          <div>
+            <div class="review-name">Margaret T.</div>
+            <div class="review-date">April 2026 · New York Times</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p class="review-text">"We celebrated our 10th anniversary here and were treated like royalty. The sommelier's pairing was inspired. Maison Dorée earns every one of its stars — and then some."</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">J</div>
+          <div>
+            <div class="review-name">James &amp; Elise R.</div>
+            <div class="review-date">March 2026 · TripAdvisor</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p class="review-text">"Chef Fontaine's sole meunière transported me to Paris instantly. The service was impeccable — warm, knowledgeable, present without being intrusive. A masterclass in hospitality."</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">S</div>
+          <div>
+            <div class="review-name">Sophie B.</div>
+            <div class="review-date">February 2026 · Yelp Elite</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p class="review-text">"The tasting menu is an investment — but one that pays dividends in memories. Each plate arrives like a piece of art. You don't just eat here; you experience something truly rare."</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">A</div>
+          <div>
+            <div class="review-name">Antoine L.</div>
+            <div class="review-date">January 2026 · Google</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p class="review-text">"Booked for a business dinner and it exceeded every expectation. The private dining room is beautiful and the staff handled our guests with grace. Will absolutely return."</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">C</div>
+          <div>
+            <div class="review-name">Caroline H.</div>
+            <div class="review-date">March 2026 · OpenTable</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p class="review-text">"Three visits, always flawless. The crème brûlée is criminally perfect. Maison Dorée has become our special-occasion ritual. There is simply no comparable experience in the city."</p>
+        <div class="review-author">
+          <div class="review-avatar" aria-hidden="true">R</div>
+          <div>
+            <div class="review-name">Robert &amp; Dana M.</div>
+            <div class="review-date">April 2026 · Google</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       RESERVATION / CONTACT
+  ════════════════════════════════════════ -->
+  <section id="reservation">
+    <div class="reservation-inner">
+
+      <div class="centered reveal">
+        <span class="section-label">Join Us</span>
+        <h2 class="section-title">Reserve Your <em>Table</em></h2>
+        <div class="divider"></div>
+        <p class="reservation-note">For parties of more than 8, or private dining enquiries, please call us directly or reach out via WhatsApp.</p>
+      </div>
+
+      <div class="form-grid reveal" id="reservationForm">
+        <div class="form-group">
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" name="firstName" placeholder="Édouard" autocomplete="given-name" />
+        </div>
+        <div class="form-group">
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" name="lastName" placeholder="Fontaine" autocomplete="family-name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 (212) 000-0000" autocomplete="tel" />
+        </div>
+        <div class="form-group">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" />
+        </div>
+        <div class="form-group">
+          <label for="time">Time</label>
+          <select id="time" name="time">
+            <option value="">Select time</option>
+            <option>12:00 PM – Lunch</option>
+            <option>12:30 PM – Lunch</option>
+            <option>1:00 PM – Lunch</option>
+            <option>6:30 PM – Dinner</option>
+            <option>7:00 PM – Dinner</option>
+            <option>7:30 PM – Dinner</option>
+            <option>8:00 PM – Dinner</option>
+            <option>8:30 PM – Dinner</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+          <select id="guests" name="guests">
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+            <option>6 Guests</option>
+            <option>7–8 Guests</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="occasion">Occasion</label>
+          <select id="occasion" name="occasion">
+            <option value="">No special occasion</option>
+            <option>Anniversary</option>
+            <option>Birthday</option>
+            <option>Business Dinner</option>
+            <option>Proposal</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label for="requests">Special Requests</label>
+          <textarea id="requests" name="requests" placeholder="Dietary requirements, allergies, seating preferences…"></textarea>
+        </div>
+        <div class="form-group full">
+          <button class="form-submit" id="submitBtn" type="button">Request Reservation</button>
+        </div>
+      </div>
+
+      <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+        <h3>Merci beaucoup</h3>
+        <p>Your reservation request has been received. Our team will confirm within 24 hours.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo">Maison <span>Dorée</span></span>
+        <p class="footer-desc">A Michelin three-star experience rooted in French tradition, perfected in New York. Open Tuesday through Sunday.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#hours">Hours</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          15 West 53rd Street<br />
+          Midtown, New York<br />
+          NY 10019<br /><br />
+          <a href="tel:+12125550192">+1 (212) 555-0192</a><br />
+          <a href="mailto:hello@maisondoree.com">hello@maisondoree.com</a>
+        </address>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <ul>
+          <li><a href="#" rel="noopener">Instagram</a></li>
+          <li><a href="#" rel="noopener">Facebook</a></li>
+          <li><a href="#" rel="noopener">TripAdvisor</a></li>
+          <li><a href="#" rel="noopener">OpenTable</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Maison Dorée. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" title="Instagram" aria-label="Instagram">&#x2665;</a>
+        <a href="#" title="Facebook"  aria-label="Facebook">f</a>
+        <a href="#" title="Twitter"   aria-label="Twitter">𝕏</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════
+       WHATSAPP BUTTON
+  ════════════════════════════════════════ -->
+  <a href="https://wa.me/12125550192" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <span class="wa-tooltip">Chat on WhatsApp</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
